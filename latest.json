@@ -1,6 +1,6 @@
 {
- "version": "1.3",
- "notes": "• impostazioni a voci: Cornice e formato, La curnìs mia, Scritte, Luogo, Rullino, Ristampe, Guida, Informazioni, ognuna con una riga che dice com'è impostata; la targhetta sotto il mirino apre Cornice e formato\n• la curnìs mia: la tua cornice, da comporre scegliendo spessore, sfondo, scritte, carattere, filo sul bordo e trama, con cinque combinazioni da cui partire\n• provino rifatto: le stampe con cornice pellicola, ridotte e unite in fila; quando la fila è troppo lunga continua in un altro file\n• rullino: chi sceglie lo sviluppo dopo un'ora o la mattina dopo riceve anche il provino del rullino\n• importa: il luogo si può dettare, e quello dato a una foto vale anche per le successive senza luogo\n• Scritte ha l'anteprima della stampa, come Cornice e formato",
- "apk": "https://github.com/PietroPaci/paclick-download/releases/download/v1.3/Paclick-1.3.apk",
+ "version": "1.3.1",
+ "notes": "• «sorprendimi» riconosce i volti anche nei ritratti a mezza figura, non solo nei primi piani; vale anche nell'importazione\n• matina non lascia più aloni attorno a capelli, rami e profili contro il cielo",
+ "apk": "https://github.com/PietroPaci/paclick-download/releases/download/v1.3.1/Paclick-1.3.1.apk",
  "page": "https://pietropaci.github.io/paclick-download/"
 }
