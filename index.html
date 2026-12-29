@@ -174,9 +174,18 @@ h1 i{font-style:normal;display:inline-block;transform:rotate(-6deg) translateY(-
   font-size:clamp(9px,2.2vw,15px);color:#ff9a2e;text-shadow:0 0 6px rgba(255,120,0,.9)}
 .frames figcaption{font-size:14.5px;line-height:1.35}
 .frames figcaption b{font-family:var(--display);font-size:18px;display:block}
-.facts .wide{grid-column:1/-1}
-.facts .wide h3{font-size:1.9em}
-.facts .wide p{max-width:62ch}
+.vere{display:flex;gap:18px;margin-top:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px}
+.vere figure{margin:0;flex:0 0 auto;scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
+.vere img{display:block;height:min(360px,80vw);width:auto;max-width:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.vere figcaption{font-size:14.5px;line-height:1.35}
+.vere figcaption b{font-family:var(--display);font-size:18px;display:block}
+.anim{display:grid;gap:26px;margin-top:64px;align-items:center}
+.anim h2{font-size:clamp(34px,7vw,56px)}
+.anim p+p{margin-top:12px}
+.anim .clip{position:relative;width:min(400px,100%);justify-self:center;transform:rotate(1.5deg)}
+.anim video{display:block;width:100%;aspect-ratio:4/5;background:#efe5d0;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.anim button{position:absolute;right:10px;top:10px;min-height:44px;font:700 14px var(--type);padding:0 16px;border:0;border-radius:22px;background:rgba(20,15,12,.82);color:#fff;cursor:pointer}
+.anim button:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
 .facts{display:grid;gap:22px 30px;margin-top:48px}
 .facts h3{font-size:22px;margin-bottom:6px}
 .facts p{font-size:16px}
@@ -223,6 +232,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .js-rv .rv.in{opacity:1;translate:0 0}
 
 @media (min-width:860px){
+  .anim{grid-template-columns:1fr 1fr;gap:50px}
   .hero{padding:30px 0 40px}
   .hero .wrap{grid-template-columns:1fr 1fr;gap:20px}
   .stage{--pw:138px;min-height:760px}
@@ -323,6 +333,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       </article>
     </div>
 
+    <div class="anim" id="animate">
+      <div class="rv">
+        <p class="eyebrow">Novità della 1.4</p>
+        <h2>Le foto animate.</h2>
+        <p>Insieme alla foto, una clip di quattro secondi: rivedi il momento prima dello scatto, poi il lampo, il clic, e la foto che esce dalla cornice, riempie lo schermo e torna al suo posto.</p>
+        <p>Con lo stesso filtro, la stessa cornice e l'audio. È un video normale: si muove anche su WhatsApp e sui social.</p>
+      </div>
+      <div class="clip">
+        <video id="clip" src="foto/animata.mp4" poster="foto/animata.jpg" muted loop playsinline preload="metadata" aria-label="Foto animata: ci si avvicina a un tunnel di luci a Peschiera del Garda, poi lo scatto"></video>
+        <button type="button" id="clipAudio" aria-pressed="false">Attiva l'audio</button>
+      </div>
+    </div>
+
+    <h2 class="frames-title rv">Così come escono dal telefono.</h2>
+    <div class="vere rv" tabindex="0" role="region" aria-label="Foto vere fatte con Paclick, scorri di lato">
+      <figure><img src="foto/vera-navolta.jpg" width="1156" height="1200" loading="lazy" alt="Palazzo Te riflesso nell'acqua, cornice pellicola"><figcaption><b>'navolta</b>Palazzo Te, Mantova</figcaption></figure>
+      <figure><img src="foto/vera-lampion.jpg" width="960" height="1200" loading="lazy" alt="Castello e albero di Natale illuminato all'ora blu, cornice istantanea"><figcaption><b>lampion</b>Ferrara, all'ora blu</figcaption></figure>
+      <figure><img src="foto/vera-mezdi.jpg" width="869" height="1200" loading="lazy" alt="Foglie gialle d'autunno, cornice nera"><figcaption><b>mezdì</b>Ostiglia, foglie di novembre</figcaption></figure>
+      <figure><img src="foto/vera-alvol.jpg" width="960" height="1200" loading="lazy" alt="Una scultura in equilibrio in una piazza, cornice istantanea"><figcaption><b>al vòl</b>Vicenza</figcaption></figure>
+      <figure><img src="foto/vera-matina.jpg" width="1200" height="955" loading="lazy" alt="Un ponte e il canale controluce, cornice pellicola"><figcaption><b>matina</b>Ostiglia, lungo l'acqua</figcaption></figure>
+    </div>
+
     <h2 class="frames-title rv">Sei modi di firmare la foto.</h2>
     <div class="frames rv">
       <figure><div class="mini"><div class="ph js-scene"></div><p>Casaleone · 14 Novembre 2026</p></div>
@@ -340,7 +372,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     </div>
 
     <div class="facts">
-      <div class="rv wide"><p class="eyebrow">Novità della 1.4</p><h3>Le foto animate</h3><p>Insieme alla foto, una clip di quattro secondi: rivedi il momento prima dello scatto, poi il lampo, il clic, e la foto che esce dalla cornice, riempie lo schermo e torna al suo posto. Con lo stesso filtro, la stessa cornice e l'audio. Si muove anche su WhatsApp e sui social.</p></div>
       <div class="rv"><h3>Pronte per i social</h3><p>1:1, 4:5 e 2:3. Le stampe verticali arrivano al 4:5 con un po' di carta in più ai lati: su Instagram e Facebook si vedono intere, cornice compresa.</p></div>
       <div class="rv"><h3>Un titolo, a voce</h3><p>Appena scattato, di' il titolo o scrivilo: va sulla stampa, nella riga grande.</p></div>
       <div class="rv"><h3>Le ristampe</h3><p>Ogni scatto tiene il suo negativo per 60 giorni: rifai la stampa con un'altra cornice o un altro formato.</p></div>
@@ -535,6 +566,15 @@ var FILTERS = [
   document.querySelectorAll(".js-scene").forEach(function(el){ el.style.background = bgOf(FILTERS[1]); });
 
   /* entrata allo scorrimento */
+  // foto animata: parte quando si vede; l'audio solo se lo si chiede
+  var clip = document.getElementById("clip"), ca = document.getElementById("clipAudio");
+  if(calm || !("IntersectionObserver" in window)) clip.controls = true;
+  else new IntersectionObserver(function(e){ if(e[0].isIntersecting){ var p = clip.play(); if(p) p.catch(function(){ clip.controls = true; }); } else clip.pause(); },{threshold:.4}).observe(clip);
+  ca.addEventListener("click", function(){
+    clip.muted = !clip.muted;
+    if(!clip.muted){ clip.currentTime = 0; clip.play(); }
+    ca.textContent = clip.muted ? "Attiva l'audio" : "Togli l'audio"; ca.setAttribute("aria-pressed", String(!clip.muted));
+  });
   if(!calm && "IntersectionObserver" in window){
     root.classList.add("js-rv");
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); },{threshold:.15});
