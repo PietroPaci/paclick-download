@@ -28,7 +28,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden;
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:clip;
   transition:background-color .6s ease,color .6s ease;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.98;margin:0;text-wrap:balance;letter-spacing:-.02em}
 p{margin:0}
@@ -148,45 +148,52 @@ h1 i{font-style:normal;display:inline-block;transform:rotate(-6deg) translateY(-
 .who h3{font-size:28px;line-height:1.05}
 .who .eyebrow{opacity:.7}
 .who ul{margin:4px 0 0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
-.frames-title{margin-top:64px;font-size:clamp(28px,5.5vw,42px)}
-.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 14px;margin-top:26px;align-items:start;max-width:760px}
-.frames figure{margin:0;display:flex;flex-direction:column;gap:10px;transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
-.frames figure:nth-child(1){transform:rotate(-3deg)}.frames figure:nth-child(2){transform:rotate(2deg) translateY(10px)}.frames figure:nth-child(3){transform:rotate(-1.5deg)}.frames figure:nth-child(4){transform:rotate(1.5deg)}.frames figure:nth-child(5){transform:rotate(-2deg) translateY(8px)}.frames figure:nth-child(6){transform:rotate(2.5deg)}
-.frames figure:hover{transform:rotate(0) scale(1.05)}
-.mini{background:var(--paper);box-shadow:0 8px 20px rgba(0,0,0,.25);padding:7% 7% 0}
-.mini .ph{position:relative;aspect-ratio:4/5;background-size:cover;background-position:center;box-shadow:inset 0 0 18px rgba(0,0,0,.28)}
-.mini p{font-family:var(--hand);font-size:clamp(11px,2.7vw,19px);line-height:1;padding:8% 2% 10%;color:#3a2d26}
-.mini.simple{background:#fff}
-.mini.simple p{font-family:var(--type);font-size:clamp(7px,1.6vw,11px);padding:9% 2% 12%}
-.mini.none{padding:0}
-.mini.black{background:#11100f;outline:1px solid rgba(240,237,230,.6);outline-offset:-3px}
-.mini.black p{font-family:var(--type);font-size:clamp(7px,1.6vw,11px);padding:9% 2% 12%;color:#f0ede6}
-.mini.strip{background:#1c1714;padding:14% 4% 0;position:relative}
-.mini.strip::before,.mini.strip::after{content:"";position:absolute;left:0;right:0;height:5%;
-  background:repeating-linear-gradient(90deg,transparent 0 5%,#e8dcc4 5% 10%,transparent 10% 12.5%)}
-.mini.strip::before{top:4%}
-.mini.strip::after{bottom:4%}
-.mini.strip p{font-family:var(--type);font-size:clamp(6px,1.4vw,10px);padding:6% 2% 16%;color:#e8a33a;letter-spacing:.06em}
-.mini.imprint{padding:0}
-.mini.imprint .ph::after{content:"Casaleone · 14 Nov 2026";position:absolute;left:6%;bottom:5%;font-family:var(--type);
-  font-size:clamp(6px,1.5vw,10.5px);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
-.mini.none .ph::after{content:"14 11 '26";position:absolute;right:7%;bottom:6%;font-family:var(--type);font-weight:700;
-  font-size:clamp(9px,2.2vw,15px);color:#ff9a2e;text-shadow:0 0 6px rgba(255,120,0,.9)}
-.frames figcaption{font-size:14.5px;line-height:1.35}
-.frames figcaption b{font-family:var(--display);font-size:18px;display:block}
-.vere{display:flex;gap:18px;margin-top:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px}
-.vere figure{margin:0;flex:0 0 auto;scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
-.vere img{display:block;height:min(360px,80vw);width:auto;max-width:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.vere figcaption{font-size:14.5px;line-height:1.35}
-.vere figcaption b{font-family:var(--display);font-size:18px;display:block}
+.stacco{margin-top:72px}
+.mid{margin-top:8px}
+.sheet h2.mid{font-size:clamp(30px,6vw,50px)}
+.hint{margin-top:10px;font-size:16px}
+.vere{display:flex;flex-wrap:wrap;gap:20px 14px;margin-top:24px}
+.vere .v{flex:var(--r) 1 calc(var(--r)*46%);min-width:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:zoom-in}
+.vere .wide{order:1}
+.vere img{display:block;width:100%;height:auto;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
+.vere .v:hover img{transform:scale(1.02) rotate(-.6deg)}
+.vere span{display:block;font-size:14.5px;line-height:1.35;margin-top:10px}
+.vere b{font-family:var(--display);font-size:18px;display:block}
+.lb{border:0;padding:0;background:none;color:#FBF6EA;width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden}
+.lb[open]{display:grid;place-items:center}
+.lb::backdrop{background:rgba(20,15,12,.94)}
+.lb figure{margin:0;text-align:center}
+.lb img{display:block;margin:auto;width:auto;height:auto;max-width:94vw;max-height:calc(100dvh - 150px)}
+.lb figcaption{margin-top:14px;font-size:16px;line-height:1.35}
+.lb figcaption b{font-family:var(--display);font-size:20px;margin-right:8px}
+.lb button{position:absolute;width:52px;height:52px;border:0;border-radius:50%;background:rgba(20,15,12,.7);color:#fff;font:400 32px/1 var(--body);cursor:pointer}
+.lb button:focus-visible{outline-color:var(--glow)}
+.lb-x{top:10px;right:10px}.lb-p{left:10px;bottom:14px}.lb-n{right:10px;bottom:14px}
+.firma{margin-top:28px}
+.prova{position:sticky;top:0;z-index:2;background:var(--paper);padding:10px 0 12px}
+.prova img{display:block;width:min(230px,28dvh);height:auto;margin:0 auto;aspect-ratio:4/5;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(0,0,0,.28))}
+.scelte{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.scelte button{min-height:44px;padding:0 11px;border:1.5px solid var(--paper-ink);border-radius:22px;background:none;color:inherit;font:500 15px var(--body);cursor:pointer}
+.elenco{border-top:1.5px solid var(--paper-ink)}
+.elenco button{display:grid;grid-template-columns:8.2em 1fr;gap:4px 12px;align-items:baseline;width:100%;min-height:52px;padding:12px 10px;border:0;border-bottom:1.5px solid rgba(36,26,21,.2);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.elenco b{font-family:var(--display);font-size:18px;line-height:1.2}
+.elenco span{font-size:15px;line-height:1.35}
+.elenco [aria-pressed=false]:hover{background:rgba(36,26,21,.07)}
+.scelte [aria-pressed=true],.elenco [aria-pressed=true]{background:var(--paper-ink);color:var(--paper)}
 .anim{display:grid;gap:26px;margin-top:64px;align-items:center}
 .anim h2{font-size:clamp(34px,7vw,56px)}
 .anim p+p{margin-top:12px}
-.anim .clip{position:relative;width:min(400px,100%);justify-self:center;transform:rotate(1.5deg)}
+.lettore{width:min(400px,100%);justify-self:center}
+.anim .clip{position:relative;transform:rotate(1.5deg)}
 .anim video{display:block;width:100%;aspect-ratio:4/5;background:#efe5d0;box-shadow:0 12px 30px rgba(0,0,0,.3)}
-.anim button{position:absolute;right:10px;top:10px;min-height:44px;font:700 14px var(--type);padding:0 16px;border:0;border-radius:22px;background:rgba(20,15,12,.82);color:#fff;cursor:pointer}
-.anim button:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
-.facts{display:grid;gap:22px 30px;margin-top:48px}
+.clip button{position:absolute;right:10px;top:10px;min-height:44px;font:700 14px var(--type);padding:0 16px;border:0;border-radius:22px;background:rgba(20,15,12,.82);color:#fff;cursor:pointer}
+.clip button:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.tre button{padding:0 0 8px;border:0;border-bottom:4px solid transparent;background:none;color:inherit;font:500 14px/1.25 var(--body);text-align:left;cursor:pointer}
+.tre img{display:block;width:100%;height:auto;margin-bottom:8px;opacity:.72}
+.tre [aria-pressed=true]{border-color:var(--shutter)}.tre [aria-pressed=true] img,.tre button:hover img{opacity:1}
+.facts{display:grid;gap:14px;margin-top:56px}
+.facts>div{background:#fff;padding:22px 22px 24px;border-radius:6px;box-shadow:0 2px 0 rgba(36,26,21,.14)}
 .facts h3{font-size:22px;margin-bottom:6px}
 .facts p{font-size:16px}
 
@@ -239,7 +246,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   .phone{width:300px}
   .print p{font-size:16.5px}.print p span{font-size:13px}
   .two{grid-template-columns:1fr 1fr}
-  .facts{grid-template-columns:repeat(2,1fr)}
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .vere{gap:26px 18px}.vere .v{flex-basis:calc(var(--r)*25%)}.vere .wide{order:0}
+  .firma{display:grid;grid-template-columns:400px 1fr;gap:56px;align-items:start}
+  .prova{top:20px;padding:0}.prova img{width:100%}.scelte{gap:8px;margin-top:20px}.scelte button{padding:0 16px}
   .three{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:repeat(3,1fr)}
   .film i{width:200px}
@@ -333,6 +343,43 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       </article>
     </div>
 
+    <p class="eyebrow stacco rv">Zero ritocchi</p>
+    <h2 class="mid rv">Così come escono da Paclick.</h2>
+    <p class="hint rv">Tocca una foto per vederla grande.</p>
+    <div class="vere" id="vere">
+      <button type="button" class="v" style="--r:0.963"><img src="foto/vera-navolta.jpg" width="1156" height="1200" loading="lazy" alt="Palazzo Te riflesso nell'acqua, cornice pellicola"><span><b>'navolta</b>Palazzo Te, Mantova</span></button>
+      <button type="button" class="v" style="--r:0.800"><img src="foto/vera-lampion.jpg" width="960" height="1200" loading="lazy" alt="Castello e albero di Natale illuminato all'ora blu, cornice istantanea"><span><b>lampion</b>Ferrara, all'ora blu</span></button>
+      <button type="button" class="v" style="--r:0.800"><img src="foto/vera-vardachi.jpg" width="960" height="1200" loading="lazy" alt="Un uomo sorridente alza un bicchiere verso l'obiettivo in una piazza affollata, cornice istantanea"><span><b>varda chì</b>Un brindisi a Mantova</span></button>
+      <button type="button" class="v" style="--r:0.724"><img src="foto/vera-mezdi.jpg" width="869" height="1200" loading="lazy" alt="Foglie gialle d'autunno, cornice nera"><span><b>mezdì</b>Ostiglia, foglie di novembre</span></button>
+      <button type="button" class="v" style="--r:0.800"><img src="foto/vera-alvol.jpg" width="960" height="1200" loading="lazy" alt="Una scultura in equilibrio in una piazza, cornice istantanea"><span><b>al vòl</b>Vicenza</span></button>
+      <button type="button" class="v wide" style="--r:1.257"><img src="foto/vera-matina.jpg" width="1200" height="955" loading="lazy" alt="Un ponte e il canale controluce, cornice pellicola"><span><b>matina</b>Ostiglia, lungo l'acqua</span></button>
+      <button type="button" class="v" style="--r:0.800"><img src="foto/vera-paparazzi.jpg" width="960" height="1200" loading="lazy" alt="Un uomo pensieroso alla scrivania davanti al computer, luce di flash, cornice istantanea"><span><b>paparazzi</b>Al lavoro col CAD</span></button>
+    </div>
+
+    <p class="eyebrow stacco rv">Otto cornici</p>
+    <h2 class="mid rv">Decidi come firmare la foto prima di scattare.</h2>
+    <div class="firma">
+      <div class="prova">
+        <img id="firmaImg" src="foto/cornici/mezdi-instant.jpg" width="720" height="900" loading="lazy" alt="Esempio: cornice Istantanea, filtro mezdì">
+        <div class="scelte" id="firmaFoto" role="group" aria-label="Foto di prova">
+          <button type="button" data-id="mezdi" aria-pressed="true">mezdì</button>
+          <button type="button" data-id="matina" aria-pressed="false">matina</button>
+          <button type="button" data-id="vardachi" aria-pressed="false">varda chì</button>
+          <button type="button" data-id="lampion" aria-pressed="false">lampion</button>
+        </div>
+      </div>
+      <div class="elenco" id="firmaLista" role="group" aria-label="Cornici">
+        <button type="button" data-id="instant" aria-pressed="true"><b>Istantanea</b><span>Carta crema, luogo e data scritti a mano.</span></button>
+        <button type="button" data-id="simple" aria-pressed="false"><b>Semplice</b><span>Bordo bianco, testo battuto a macchina.</span></button>
+        <button type="button" data-id="black" aria-pressed="false"><b>Nera</b><span>La semplice in negativo: fondo nero, scritte chiare.</span></button>
+        <button type="button" data-id="film" aria-pressed="false"><b>Pellicola</b><span>Una striscia di negativo con le perforazioni.</span></button>
+        <button type="button" data-id="imprint" aria-pressed="false"><b>Impresse</b><span>Nessun bordo, le scritte sulla foto.</span></button>
+        <button type="button" data-id="datario" aria-pressed="false"><b>Datario</b><span>Solo la data arancione, come le compatte anni '90.</span></button>
+        <button type="button" data-id="none" aria-pressed="false"><b>Nessuna</b><span>La foto e basta, col suo filtro.</span></button>
+        <button type="button" data-id="custom" aria-pressed="false"><b>La curnìs mia</b><span>Colore, bordo e carattere li scegli tu.</span></button>
+      </div>
+    </div>
+
     <div class="anim" id="animate">
       <div class="rv">
         <p class="eyebrow">Novità della 1.4</p>
@@ -340,37 +387,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <p>Insieme alla foto, una clip di quattro secondi: rivedi il momento prima dello scatto, poi il lampo, il clic, e la foto che esce dalla cornice, riempie lo schermo e torna al suo posto.</p>
         <p>Con lo stesso filtro, la stessa cornice e l'audio. È un video normale: si muove anche su WhatsApp e sui social.</p>
       </div>
-      <div class="clip">
-        <video id="clip" src="foto/animata.mp4" poster="foto/animata.jpg" muted loop playsinline preload="metadata" aria-label="Foto animata: ci si avvicina a un tunnel di luci a Peschiera del Garda, poi lo scatto"></video>
-        <button type="button" id="clipAudio" aria-pressed="false">Attiva l'audio</button>
+      <div class="lettore">
+        <div class="clip">
+          <video id="clip" src="foto/animata.mp4" poster="foto/animata.jpg" muted loop playsinline preload="metadata" aria-label="Foto animata: ci si avvicina a un tunnel di luci, poi lo scatto"></video>
+          <button type="button" id="clipAudio" aria-pressed="false">Attiva l'audio</button>
+        </div>
+        <div class="tre" id="clips" role="group" aria-label="Scegli la foto animata">
+          <button type="button" data-id="animata" data-alt="ci si avvicina a un tunnel di luci, poi lo scatto" aria-pressed="true"><img src="foto/animata.jpg" width="720" height="900" loading="lazy" alt=""><span>Tunnel di luci</span></button>
+          <button type="button" data-id="animata-lago" data-alt="la luce si muove sull'acqua del lago, poi lo scatto" aria-pressed="false"><img src="foto/animata-lago.jpg" width="720" height="900" loading="lazy" alt=""><span>Riflessi sul lago</span></button>
+          <button type="button" data-id="animata-albero" data-alt="un albero verde illuminato lungo il canale, poi lo scatto" aria-pressed="false"><img src="foto/animata-albero.jpg" width="720" height="900" loading="lazy" alt=""><span>Canale di Mezzo</span></button>
+        </div>
       </div>
-    </div>
-
-    <h2 class="frames-title rv">Così come escono dal telefono.</h2>
-    <div class="vere rv" tabindex="0" role="region" aria-label="Foto vere fatte con Paclick, scorri di lato">
-      <figure><img src="foto/vera-navolta.jpg" width="1156" height="1200" loading="lazy" alt="Palazzo Te riflesso nell'acqua, cornice pellicola"><figcaption><b>'navolta</b>Palazzo Te, Mantova</figcaption></figure>
-      <figure><img src="foto/vera-lampion.jpg" width="960" height="1200" loading="lazy" alt="Castello e albero di Natale illuminato all'ora blu, cornice istantanea"><figcaption><b>lampion</b>Ferrara, all'ora blu</figcaption></figure>
-      <figure><img src="foto/vera-vardachi.jpg" width="960" height="1200" loading="lazy" alt="Un uomo sorridente alza un bicchiere verso l'obiettivo in una piazza affollata, cornice istantanea"><figcaption><b>varda chì</b>Un brindisi a Mantova</figcaption></figure>
-      <figure><img src="foto/vera-mezdi.jpg" width="869" height="1200" loading="lazy" alt="Foglie gialle d'autunno, cornice nera"><figcaption><b>mezdì</b>Ostiglia, foglie di novembre</figcaption></figure>
-      <figure><img src="foto/vera-alvol.jpg" width="960" height="1200" loading="lazy" alt="Una scultura in equilibrio in una piazza, cornice istantanea"><figcaption><b>al vòl</b>Vicenza</figcaption></figure>
-      <figure><img src="foto/vera-matina.jpg" width="1200" height="955" loading="lazy" alt="Un ponte e il canale controluce, cornice pellicola"><figcaption><b>matina</b>Ostiglia, lungo l'acqua</figcaption></figure>
-      <figure><img src="foto/vera-paparazzi.jpg" width="960" height="1200" loading="lazy" alt="Un uomo pensieroso alla scrivania davanti al computer, luce di flash, cornice istantanea"><figcaption><b>paparazzi</b>Al lavoro col CAD</figcaption></figure>
-    </div>
-
-    <h2 class="frames-title rv">Sei modi di firmare la foto.</h2>
-    <div class="frames rv">
-      <figure><div class="mini"><div class="ph js-scene"></div><p>Casaleone · 14 Novembre 2026</p></div>
-        <figcaption><b>Instant</b>Luogo e data scritti a mano.</figcaption></figure>
-      <figure><div class="mini simple"><div class="ph js-scene"></div><p>Casaleone · 14 Novembre 2026</p></div>
-        <figcaption><b>Semplice</b>Testo battuto a macchina.</figcaption></figure>
-      <figure><div class="mini black"><div class="ph js-scene"></div><p>Casaleone · 14 Novembre 2026</p></div>
-        <figcaption><b>Nera</b>La semplice in negativo, con un filo bianco.</figcaption></figure>
-      <figure><div class="mini strip"><div class="ph js-scene"></div><p>CASALEONE · 14.11.26 · 23</p></div>
-        <figcaption><b>Pellicola</b>Una striscia di negativo con le perforazioni.</figcaption></figure>
-      <figure><div class="mini imprint"><div class="ph js-scene"></div></div>
-        <figcaption><b>Impresse</b>Nessun bordo, le scritte sulla foto.</figcaption></figure>
-      <figure><div class="mini none"><div class="ph js-scene"></div></div>
-        <figcaption><b>Nessuna</b>Il datario arancione delle compatte anni '90.</figcaption></figure>
     </div>
 
     <div class="facts">
@@ -383,6 +410,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     </div>
   </div>
 </section>
+
+<dialog class="lb" id="lb" aria-label="Foto ingrandita">
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-x" id="lbX" aria-label="Chiudi">×</button>
+  <button type="button" class="lb-p" id="lbP" aria-label="Foto precedente">‹</button>
+  <button type="button" class="lb-n" id="lbN" aria-label="Foto successiva">›</button>
+</dialog>
 
 <section class="dark">
   <div class="film" aria-hidden="true"><div id="film"></div></div>
@@ -565,18 +599,51 @@ var FILTERS = [
   $("tape").innerHTML = names + names + names + names;
   var fr = ["matina","bar","vardachi","lago","alvol","mezdi","gazebo","paparazzi","navolta","lampion"].map(function(id){ return '<i style="background:#3a302a url(foto/' + id + '.jpg) center/cover"></i>'; }).join("");
   $("film").innerHTML = fr + fr;
-  document.querySelectorAll(".js-scene").forEach(function(el){ el.style.background = bgOf(FILTERS[1]); });
 
   /* entrata allo scorrimento */
   // foto animata: parte quando si vede; l'audio solo se lo si chiede
-  var clip = document.getElementById("clip"), ca = document.getElementById("clipAudio");
-  if(calm || !("IntersectionObserver" in window)) clip.controls = true;
-  else new IntersectionObserver(function(e){ if(e[0].isIntersecting){ var p = clip.play(); if(p) p.catch(function(){ clip.controls = true; }); } else clip.pause(); },{threshold:.4}).observe(clip);
+  var clip = $("clip"), ca = $("clipAudio"), auto2 = !calm && "IntersectionObserver" in window;
+  function press(box,b){ box.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed", String(x===b)); }); }
+  function playClip(){ var p = clip.play(); if(p) p.catch(function(e){ if(e.name!=="AbortError") clip.controls = true; }); }
+  if(!auto2) clip.controls = true;
+  else new IntersectionObserver(function(e){ if(e[0].isIntersecting) playClip(); else clip.pause(); },{threshold:.4}).observe(clip);
   ca.addEventListener("click", function(){
     clip.muted = !clip.muted;
-    if(!clip.muted){ clip.currentTime = 0; clip.play(); }
+    if(!clip.muted){ clip.currentTime = 0; playClip(); }
     ca.textContent = clip.muted ? "Attiva l'audio" : "Togli l'audio"; ca.setAttribute("aria-pressed", String(!clip.muted));
   });
+  $("clips").addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    press(this,b);
+    clip.poster = "foto/" + b.dataset.id + ".jpg"; clip.src = "foto/" + b.dataset.id + ".mp4";
+    clip.setAttribute("aria-label", "Foto animata: " + b.dataset.alt); playClip();
+  });
+
+  // cornici: una foto di prova, otto modi di firmarla (immagini uscite dall'app)
+  var fi = $("firmaImg"), fl = $("firmaLista"), ff = $("firmaFoto");
+  function firma(){
+    var c = fl.querySelector("[aria-pressed=true]"), f = ff.querySelector("[aria-pressed=true]");
+    fi.src = "foto/cornici/" + f.dataset.id + "-" + c.dataset.id + ".jpg";
+    fi.alt = "Esempio: cornice " + c.querySelector("b").textContent + ", filtro " + f.textContent;
+  }
+  [fl,ff].forEach(function(box){ box.addEventListener("click", function(e){ var b = e.target.closest("button"); if(b){ press(box,b); firma(); } }); });
+
+  // foto vere: si toccano e si ingrandiscono
+  var lb = $("lb"), vs = [].slice.call(document.querySelectorAll("#vere .v")), at = 0, sx = null;
+  function show(k){
+    at = (k + vs.length) % vs.length; var im = vs[at].querySelector("img"), t = vs[at].querySelector("span");
+    $("lbImg").src = im.getAttribute("src"); $("lbImg").alt = im.alt; $("lbCap").innerHTML = t.innerHTML;
+  }
+  vs.forEach(function(b,k){ b.addEventListener("click", function(){ show(k); lb.showModal(); root.style.overflow = "hidden"; $("lbX").focus(); }); });
+  lb.addEventListener("close", function(){ root.style.overflow = ""; vs[at].focus(); });
+  lb.addEventListener("click", function(e){ if(!e.target.closest("button,img,figcaption")) lb.close(); });
+  lb.addEventListener("keydown", function(e){ if(e.key==="ArrowRight") show(at+1); if(e.key==="ArrowLeft") show(at-1); });
+  lb.addEventListener("pointerdown", function(e){ sx = e.clientX; });
+  lb.addEventListener("touchend", function(e){ if(sx===null) return; var d = e.changedTouches[0].clientX - sx; sx = null; if(Math.abs(d)>50) show(at + (d<0?1:-1)); });
+  $("lbX").addEventListener("click", function(){ lb.close(); });
+  $("lbP").addEventListener("click", function(){ show(at-1); });
+  $("lbN").addEventListener("click", function(){ show(at+1); });
+
   if(!calm && "IntersectionObserver" in window){
     root.classList.add("js-rv");
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); },{threshold:.15});
