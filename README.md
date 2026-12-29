@@ -8,6 +8,6 @@ Paclick controlla da solo, una volta al giorno, se qui c'è una versione nuova e
 
 ## Versione attuale
 
-**1.0.1** — [scarica](https://github.com/PietroPaci/paclick-download/releases/download/v1.0.1/Paclick-1.0.1.apk)
+**1.4** — [scarica](https://github.com/PietroPaci/paclick-download/releases/download/v1.4/Paclick-1.4.apk)
 
 `latest.json` dice all'app qual è l'ultima versione.
