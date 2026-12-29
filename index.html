@@ -60,6 +60,8 @@ h1 i{font-style:normal;display:inline-block;transform:rotate(-6deg) translateY(-
 .odo b{background:var(--bakelite);color:var(--glow);font-size:19px;line-height:1;padding:6px 6px 4px;border-radius:4px;
   font-variant-numeric:tabular-nums;box-shadow:inset 0 2px 3px rgba(0,0,0,.6)}
 .count[hidden]{display:none}
+.checks{list-style:none;display:flex;flex-wrap:wrap;gap:6px 20px;margin:20px 0 0;padding:0;font-weight:500;font-size:16px}
+.checks li::before{content:"✓";content:"✓" / "";font-weight:800;margin-right:7px}
 
 /* ---------- il telefono ---------- */
 .stage{position:relative;padding:96px 0 34px;display:flex;flex-direction:column;align-items:center;min-height:700px}
@@ -277,6 +279,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         </a>
         <p class="count js-count" hidden>già scaricata <span class="odo js-odo" aria-hidden="true"></span><span class="js-odo-sr" style="position:absolute;left:-9999px"></span> volte</p>
       </div>
+      <ul class="checks">
+        <li>Niente ritocchi dopo</li>
+        <li>Zero pubblicità</li>
+        <li>Si aggiorna da sola</li>
+        <li>Le foto restano sul tuo telefono</li>
+      </ul>
     </div>
 
     <div class="stage" id="stage">
