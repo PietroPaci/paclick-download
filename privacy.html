@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy — Paclick</title>
+<meta name="description" content="Informativa sulla privacy di Paclick (app fotografica per Android). Nessun account, nessuna pubblicità, nessun tracciamento.">
+<style>
+:root{
+  --bg:#FBF6EA;
+  --card:#FFFFFF;
+  --ink:#241A15;
+  --muted:#5E524A;
+  --line:rgba(36,26,21,.13);
+  --accent:#E0452B;
+  --pill:#EFE6D4;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16.5px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:36px 22px 72px}
+header{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  padding-bottom:22px;border-bottom:2px solid var(--ink);margin-bottom:28px;
+}
+.brand{font-size:26px;font-weight:800;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.lang-switch{display:inline-flex;gap:6px;background:var(--pill);padding:4px;border-radius:999px}
+.lang-switch button{
+  border:0;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;
+  padding:6px 14px;border-radius:999px;cursor:pointer;transition:all .15s;
+}
+.lang-switch button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.meta{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--muted);margin-bottom:18px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.12;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:20px;line-height:1.25;margin:32px 0 10px;letter-spacing:-.01em}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:20px}
+li{margin-bottom:8px}
+.summary{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:18px 20px;margin:20px 0 26px;
+}
+.summary strong{display:block;margin-bottom:6px;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+code{background:var(--pill);padding:2px 6px;border-radius:5px;font-size:14px}
+.todo-email{
+  background:#FFF2CC;color:#5C3D00;border:1px dashed #C79100;
+  padding:2px 7px;border-radius:5px;font-weight:700;
+}
+footer{
+  margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">Pa<span>click</span></a>
+    <div class="lang-switch" role="group" aria-label="Lingua / Language">
+      <button type="button" id="btnIt" aria-pressed="true">Italiano</button>
+      <button type="button" id="btnEn" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <!-- ==================== ITALIANO ==================== -->
+  <main id="langIt" lang="it">
+    <p class="meta">APP: PACLICK (app.paclick) · ULTIMO AGGIORNAMENTO: 30 DICEMBRE 2026</p>
+    <h1>Informativa sulla privacy</h1>
+
+    <div class="summary">
+      <strong>In breve</strong>
+      Paclick non richiede registrazione, non contiene pubblicità, non usa strumenti di tracciamento o analytics e non invia le tue foto e i tuoi video da nessuna parte: restano sul tuo telefono. Per scrivere il nome del luogo l'app chiede a servizi esterni, usando la posizione, solo se gliela concedi (punto 4).
+    </div>
+
+    <h2>1. Chi sviluppa l'app</h2>
+    <p>Paclick è un'applicazione indipendente per Android sviluppata da <strong>Pietro Paci</strong> (Mantova, Italia). Per qualsiasi domanda relativa alla privacy puoi scrivere a: <a href="mailto:app.paclick@gmail.com">app.paclick@gmail.com</a>.</p>
+
+    <h2>2. Dati raccolti dallo sviluppatore</h2>
+    <p>Lo sviluppatore <strong>non raccoglie, non archivia e non vende</strong> alcun dato personale, né utilizza SDK pubblicitari o di analisi statistica di terze parti.</p>
+    <p>Le foto scattate, le clip animate, i negativi conservati per le ristampe (60 giorni, se non cambi l'impostazione), i rullini analogici e le impostazioni vengono salvati esclusivamente nella memoria locale del tuo dispositivo.</p>
+
+    <h2>3. Permessi richiesti e come vengono usati</h2>
+    <ul>
+      <li><strong>Fotocamera:</strong> necessaria per inquadrare, scattare foto e registrare le brevi clip animate (4 secondi). Le immagini restano sul dispositivo.</li>
+      <li><strong>Posizione (facoltativa):</strong> usata solo se la attivi, per scrivere il nome del luogo sul bordo della stampa (e, se rispondi sì alla domanda che l'app fa una volta, per salvare le coordinate GPS nei dati EXIF della foto: chi riceve il file originale può leggerle. Si cambia quando vuoi in Impostazioni › Luogo). Senza questo permesso Paclick funziona normalmente mostrando solo la data.</li>
+      <li><strong>Microfono (facoltativo):</strong> usato solo in due casi: per registrare l'audio ambientale delle foto animate (salvato solo sul telefono) e per dettare a voce il titolo della foto. Per la dettatura, Paclick usa il servizio di riconoscimento vocale di Android (preferendo il riconoscimento locale sul dispositivo quando disponibile; vedi il punto 4).</li>
+      <li><strong>Foto / Galleria (facoltativo):</strong> utilizzato solo quando scegli volontariamente delle foto esistenti tramite «Importa» o dal menu «Condividi» di Android per applicare filtri e cornici in locale.</li>
+      <li><strong>Notifiche (facoltative):</strong> utilizzate esclusivamente in locale per avvisarti quando un rullino in modalità analogica ha terminato lo sviluppo.</li>
+      <li><strong>Accesso a Internet:</strong> utilizzato solo per i servizi descritti al punto 4.</li>
+    </ul>
+
+    <h2>4. Servizi esterni utilizzati</h2>
+    <p>Lo sviluppatore non ha server propri e non riceve questi dati. Paclick usa questi servizi, ognuno solo quando serve alla funzione descritta:</p>
+    <ul>
+      <li><strong>Nome della città (Android Geocoder):</strong> per trasformare le coordinate GPS nel nome della città viene utilizzato il servizio Geocoder di Android, che di solito le invia a Google (o al fornitore scelto dal produttore del telefono). Succede solo se hai concesso la posizione, oppure quando importi una foto che contiene le coordinate e chiedi di scriverne il luogo.</li>
+      <li><strong>Luogo preciso (OpenStreetMap / Nominatim):</strong> solo se scegli «preciso» in Impostazioni › Luogo (di partenza è spento), Paclick invia le coordinate geografiche tramite connessione cifrata HTTPS a <code>nominatim.openstreetmap.org</code> per ricavare il nome del luogo vicino (es. un monumento o una piazza). Insieme alle coordinate non viene inviato alcun nome o identificativo, ma, come ogni sito, il servizio vede l'indirizzo IP e può conservarlo nei suoi registri. I risultati restano in memoria sul telefono per ridurre le richieste. Chi usa questa opzione fa anche leggere all'app, al massimo una volta al giorno, un piccolo file su GitHub che dice se il servizio è attivo. Per maggiori informazioni consulta la <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">Privacy Policy di OpenStreetMap Foundation</a>.</li>
+      <li><strong>Titolo a voce:</strong> se detti il titolo, la voce è trascritta dal servizio di riconoscimento vocale del telefono. Dove è disponibile lavora sul dispositivo; altrimenti il servizio (di solito Google) può inviare l'audio ai propri server, secondo la sua informativa. Paclick non conserva quell'audio. Puoi sempre scrivere il titolo a mano.</li>
+      <li><strong>Avviso di aggiornamento (solo nella versione scaricata dal sito, non in quella del Play Store):</strong> l'app legge da GitHub, al massimo ogni 6 ore, il numero dell'ultima versione. Non invia altro; GitHub vede l'indirizzo IP, come per ogni pagina visitata.</li>
+    </ul>
+
+    <h2>5. Registro degli errori</h2>
+    <p>In caso di errore tecnico, Paclick salva un breve registro diagnostico (modello del dispositivo, versione di Android e dettagli tecnici dell'errore, senza foto né dati personali) in un file privato sul tuo telefono. Questo file <strong>non viene mai inviato automaticamente</strong>: sei tu a decidere se mandarlo allo sviluppatore, dalla sezione Informazioni dell'app. Se ci scrivi, il messaggio e l'indirizzo servono solo a risponderti e a correggere il problema; puoi chiederne la cancellazione in qualsiasi momento.</p>
+
+    <h2>6. Conservazione e cancellazione dei dati</h2>
+    <p>Foto, video e impostazioni sono solo sul tuo dispositivo, quindi li controlli tu. Se disinstalli Paclick, o ne cancelli i dati dalle impostazioni di Android, spariscono negativi, rullini, registro errori e preferenze. Le foto e i video già salvati nella galleria invece restano: quelli si cancellano dalla galleria.</p>
+
+    <h2>7. Minori</h2>
+    <p>Paclick è un'app fotografica generica e non è progettata specificamente per bambini di età inferiore ai 13 anni, né raccoglie consapevolmente dati personali di minori.</p>
+
+    <h2>8. Aggiornamenti a questa informativa</h2>
+    <p>Eventuali modifiche a questa informativa (ad esempio in caso di nuove funzionalità) saranno pubblicate su questa pagina aggiornando la data in alto.</p>
+  </main>
+
+  <!-- ==================== ENGLISH ==================== -->
+  <main id="langEn" lang="en" hidden>
+    <p class="meta">APP: PACLICK (app.paclick) · LAST UPDATED: DECEMBER 30, 2026</p>
+    <h1>Privacy Policy</h1>
+
+    <div class="summary">
+      <strong>In short</strong>
+      Paclick requires no account, contains no ads, uses no analytics or tracking SDKs, and never uploads your photos or videos anywhere: they stay on your phone. To print the place name, the app asks external services using your location, only if you grant it (section 4).
+    </div>
+
+    <h2>1. Developer &amp; Contact</h2>
+    <p>Paclick is an independent Android app developed by <strong>Pietro Paci</strong> (Mantua, Italy). For any privacy questions, contact: <a href="mailto:app.paclick@gmail.com">app.paclick@gmail.com</a>.</p>
+
+    <h2>2. Data Collected by the Developer</h2>
+    <p>The developer <strong>does not collect, store, sell, or share</strong> personal data, and the app includes no third-party advertising or analytics SDKs.</p>
+    <p>All photos, animated clips, reprint negatives (60 days unless you change the setting), analog rolls, and app settings are stored strictly locally on your device.</p>
+
+    <h2>3. Permissions and How They Are Used</h2>
+    <ul>
+      <li><strong>Camera:</strong> required to preview, capture photos, and record 4-second animated clips locally on your device.</li>
+      <li><strong>Location (optional):</strong> used only if granted, to print the place name on the photo border (and, if you answer yes when the app asks once, to write GPS coordinates into the photo's EXIF data: anyone who gets the original file can read them. You can change this any time in Settings › Place). Without it, Paclick works normally and prints the date only.</li>
+      <li><strong>Microphone (optional):</strong> used only in two cases: recording ambient audio for 4-second animated photos (stored locally) and dictating a photo title. Voice dictation uses Android's built-in speech recognition service (preferring on-device recognition when available; see section 4).</li>
+      <li><strong>Photos / Media (optional):</strong> accessed only when you explicitly choose existing photos via «Import» or Android's Share menu to apply filters and frames locally.</li>
+      <li><strong>Notifications (optional):</strong> used strictly locally to alert you when an analog roll finishes developing.</li>
+      <li><strong>Internet access:</strong> used only for the services described in section 4.</li>
+    </ul>
+
+    <h2>4. External Services</h2>
+    <p>The developer runs no servers and does not receive this data. Paclick uses these services, each only when its feature needs it:</p>
+    <ul>
+      <li><strong>City name (Android Geocoder):</strong> Android's Geocoder turns coordinates into a town name, usually by sending them to Google (or the provider chosen by your phone's maker). This happens only if you granted location, or when you import a photo that contains coordinates and ask for its place.</li>
+      <li><strong>Precise place name (OpenStreetMap / Nominatim):</strong> only if you choose «precise» in Settings › Place (off by default), Paclick sends geographic coordinates over HTTPS to <code>nominatim.openstreetmap.org</code> to look up a nearby landmark or place name. No name or identifier is sent with the coordinates but, like any website, the service sees your IP address and may keep it in its logs. Results are cached on your device. With this option on, the app also reads, at most once a day, a small file on GitHub that says whether the service is available. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap Foundation Privacy Policy</a> for details.</li>
+      <li><strong>Spoken titles:</strong> if you dictate a title, your phone's speech recognition service transcribes it. Where available it works on the device; otherwise the service (usually Google) may send the audio to its servers under its own policy. Paclick does not keep that audio. You can always type the title instead.</li>
+      <li><strong>Update notice (only in the version downloaded from our website, not the Play Store one):</strong> at most every 6 hours the app reads the latest version number from GitHub. It sends nothing else; GitHub sees your IP address, as with any page you visit.</li>
+    </ul>
+
+    <h2>5. Diagnostic Error Log</h2>
+    <p>If a technical error occurs, Paclick writes a short local diagnostic log (device model, Android version, and technical stack trace—no photos or personal data) to a private file on your device. This file is <strong>never sent automatically</strong>; you decide whether to send it to the developer from the app's Info screen. If you write to us, your message and address are used only to reply and fix the problem; you can ask for their deletion at any time.</p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>Photos, videos and settings are only on your device, so you control them. Uninstalling Paclick, or clearing its data in Android settings, removes negatives, rolls, the error log and preferences. Photos and videos already saved to your gallery stay there: delete those from the gallery.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Paclick is a general-audience photography app and is not directed to children under 13, nor does it knowingly collect personal information from children.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>Any future updates to this policy will be posted on this page with an updated revision date above.</p>
+  </main>
+
+  <footer>
+    <span>Paclick · Mantova, Italia</span>
+    <span><a href="./">Torna a Paclick</a></span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var btnIt = document.getElementById("btnIt"), btnEn = document.getElementById("btnEn");
+  var langIt = document.getElementById("langIt"), langEn = document.getElementById("langEn");
+  function setLang(en){
+    langIt.hidden = en; langEn.hidden = !en;
+    btnIt.setAttribute("aria-pressed", en ? "false" : "true");
+    btnEn.setAttribute("aria-pressed", en ? "true" : "false");
+    document.documentElement.lang = en ? "en" : "it";
+  }
+  btnIt.addEventListener("click", function(){ setLang(false); });
+  btnEn.addEventListener("click", function(){ setLang(true); });
+  if(location.hash === "#en" || (navigator.language && !navigator.language.toLowerCase().startsWith("it"))){
+    setLang(true);
+  }
+})();
+</script>
+</body>
+</html>
